@@ -95,7 +95,7 @@ Frontends request a presigned upload ticket (`POST /v1/uploads/presign`), upload
 ## 4. Repository & Directory Structure
 
 ```
-B:\workgit\uploadgate\
+uploadgate/
 ├── cmd\
 │   └── uploadgate\
 │       └── main.go                 # Gateway daemon entrypoint, CLI commands (serve, verify, presign, health)
